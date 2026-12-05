@@ -2,7 +2,7 @@
 <p align="center">
   <a href="https://github.com/Prachiverma44"><img src="assets/banner.svg" alt="Prachi Verma banner" width="100%" /></a>
 </p>
- 
+
 <!-- Intro: photo + typing animation -->
 <table align="center" border="0">
   <tr>
@@ -10,7 +10,7 @@
       <a href="https://github.com/Prachiverma44"><img src="assets/profile-frame.svg" width="320" alt="Prachi Verma" /></a>
     </td>
     <td align="left" valign="middle" width="60%">
-      <h2>Namaste! 👋 I'm Prachi</h2>
+      <h2>Hello! 👋 I'm Prachi</h2>
       <a href="https://github.com/Prachiverma44">
         <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=00F5D4&width=480&height=45&lines=Final-Year+CSE+Student+%F0%9F%8E%93;MERN+%26+GenAI+Builder+%F0%9F%9A%80;DSA+%26+System+Design+Educator+%F0%9F%8E%A5;Let's+talk+code!+%F0%9F%92%BB" alt="Typing SVG" />
       </a>
@@ -19,18 +19,19 @@
       <a href="https://github.com/Prachiverma44?tab=followers"><img src="https://img.shields.io/github/followers/Prachiverma44?style=for-the-badge&logo=github&color=0d1117&labelColor=00b8a9" /></a>
       <br><br>
       <a href="https://www.linkedin.com/in/prachi-verma-sde"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-      <a href="https://www.instagram.com/engineer_prachi_verma"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+      <a href="https://www.instagram.com/skillup_engineers"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+      <a href="https://www.youtube.com/@Prachi_verma_04"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
       <br>
       <a href="https://leetcode.com/prachiverma04"><img src="https://img.shields.io/badge/LeetCode-280%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
       <a href="mailto:prachiverma0044@gmail.com"><img src="https://img.shields.io/badge/Gmail-Mail%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
     </td>
   </tr>
 </table>
- 
+
 <a href="https://github.com/Prachiverma44"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"></a>
- 
+
 ## 👩‍💻 About Me
- 
+
 - 🎓 **Final-Year B.Tech CSE** student at RKGIT, Ghaziabad (graduating 2027)
 - 💻 Languages: **C++** and **JavaScript**
 - 🚀 Building **full-stack apps, GenAI projects and RAG pipelines**
@@ -38,11 +39,11 @@
 - 🎥 I teach **DSA & System Design** on Instagram and YouTube
 - 🎬 Fun fact: I turn DSA patterns into easy reels
 - 🤝 Looking for **SDE opportunities & cool collabs**
- 
+
 <a href="https://github.com/Prachiverma44"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"></a>
- 
+
 ## 🛠️ Tech Stack
- 
+
 <p align="center">
   <a href="https://isocpp.org"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="56" height="56" alt="C++" /></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="56" height="56" alt="JavaScript" /></a>
@@ -56,18 +57,18 @@
   <a href="https://vercel.com"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="56" height="56" alt="Vercel" /></a>
   <a href="https://code.visualstudio.com"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="56" height="56" alt="VS Code" /></a>
 </p>
- 
+
 <p align="center">
   <a href="https://ai.google.dev/gemini-api/docs"><img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" /></a>
   <a href="https://www.pinecone.io"><img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white" /></a>
   <a href="https://en.wikipedia.org/wiki/Retrieval-augmented_generation"><img src="https://img.shields.io/badge/RAG-00b8a9?style=for-the-badge" /></a>
   <a href="https://en.wikipedia.org/wiki/Multi-agent_system"><img src="https://img.shields.io/badge/Multi--Agent_Systems-6C47FF?style=for-the-badge" /></a>
 </p>
- 
+
 <a href="https://github.com/Prachiverma44"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"></a>
- 
+
 ## 📌 Featured Projects
- 
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -96,42 +97,28 @@
     </td>
   </tr>
 </table>
- 
+
 <a href="https://github.com/Prachiverma44"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"></a>
- 
+
 ## 📊 GitHub Stats
- 
-<p align="center">
-  <a href="https://github.com/Prachiverma44"><img height="170" src="https://github-readme-stats.vercel.app/api?username=Prachiverma44&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" /></a>
-  <a href="https://github.com/Prachiverma44"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prachiverma44&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" /></a>
-</p>
- 
+
 <p align="center">
   <a href="https://github.com/Prachiverma44"><img src="https://streak-stats.demolab.com?user=Prachiverma44&theme=tokyonight&hide_border=true&background=0d1117" /></a>
 </p>
- 
-<p align="center">
-  <a href="https://github.com/Prachiverma44"><img src="https://github-profile-trophy.vercel.app/?username=Prachiverma44&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" /></a>
-</p>
- 
-<p align="center">
-  <a href="https://github.com/Prachiverma44"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Prachiverma44&theme=tokyo-night&hide_border=true&area=true&color=00F5D4&line=00b8a9&point=ffffff" width="100%" /></a>
-</p>
- 
+
 <a href="https://github.com/Prachiverma44"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"></a>
- 
+
 ## 🌱 Currently
- 
+
 - 🔭 Working on DSA, System Design and full-stack + GenAI projects
 - 📚 Preparing for SDE roles
 - 🎬 Creating tech content to help other students
 - 💬 Ask me about **C++, DSA, MERN, RAG**
- 
+
 <h3 align="center">💡 <i>"DSA ratta lagane ka nahi, patterns samajhne ka khel hai."</i></h3>
 <p align="center">— Prachi Verma</p>
- 
+
 <!-- Footer -->
 <p align="center">
   <a href="https://github.com/Prachiverma44"><img src="assets/footer.svg" alt="footer" width="100%" /></a>
 </p>
- 
