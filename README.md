@@ -42,6 +42,59 @@
 
 <a href="https://github.com/Prachiverma44"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"></a>
 
+## 🎬 DSA in Motion
+
+<p align="center">
+  <a href="https://www.youtube.com/@Prachi_verma_04"><img src="assets/binary-search.svg" width="100%" alt="Binary search animation" /></a>
+</p>
+
+<p align="center"><i>I explain DSA patterns visually. The full series is on YouTube and Instagram 🎥</i></p>
+
+<a href="https://github.com/Prachiverma44"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"></a>
+
+## 🏟️ DSA Arena
+
+<p align="center"><i>Solve today's puzzle right from my profile. A bot checks your answer and puts you on my Hall of Fame 🏆</i></p>
+
+<!--ARENA:START-->
+### 🧩 Today's challenge: Binary Search Worst Case (1/7)
+
+> A sorted array has 1000 elements. In the worst case, how many comparisons does binary search need to find an element (or decide it is missing)?
+
+<details><summary>💡 Hint 1</summary>
+
+Every comparison throws away half of the remaining elements.
+
+</details>
+
+<details><summary>💡 Hint 2</summary>
+
+How many times can you halve 1000 until only 1 element is left?
+
+</details>
+
+<details><summary>💡 Hint 3</summary>
+
+The answer is floor(log2 n) + 1. Compute log2(1000) first.
+
+</details>
+
+<p align="center"><a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p1&body=Answer%3A%20"><img src="https://img.shields.io/badge/Submit_your_answer-Open_an_issue_and_hit_Submit-00b8a9?style=for-the-badge&logo=github&logoColor=white" alt="Submit your answer" /></a></p>
+
+<p align="center"><i>A bot checks your answer within a minute. Keep the text <code>Answer:</code> and type your answer after it.</i></p>
+
+#### ✅ Solved today
+
+Nobody yet. Be the first! 🚀
+
+#### 🏆 Hall of Fame
+
+The board is empty. Your name could be here! 👑
+
+<!--ARENA:END-->
+
+<a href="https://github.com/Prachiverma44"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"></a>
+
 ## 🛠️ Tech Stack
 
 <p align="center">
