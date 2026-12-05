@@ -1,81 +1,31 @@
-<h1 align="center">Hi, I'm Prachi Verma 👋</h1>
+<!-- Header banner --> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Prachi%20Verma&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MERN%20%7C%20GenAI%20%7C%20DSA%20%26%20System%20Design&descAlignY=58&descSize=20" width="100%" /> </p> <!-- Typing animation --> <p align="center"> <a href="https://github.com/Prachiverma44"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00F5D4&center=true&vCenter=true&width=700&lines=Final-Year+CSE+Student+%F0%9F%8E%93;MERN+%26+GenAI+Builder+%F0%9F%9A%80;DSA+%26+System+Design+Educator+%F0%9F%8E%A5;Let's+talk+code!+%F0%9F%92%BB" alt="Typing SVG" /> </a> </p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=Prachiverma44&label=Profile%20Views&color=00b8a9&style=for-the-badge" /> <img src="https://img.shields.io/github/followers/Prachiverma44?style=for-the-badge&logo=github&color=0d1117&labelColor=00b8a9" /> </p> <p align="center"> <a href="https://www.linkedin.com/in/prachi-verma-sde"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="https://www.instagram.com/engineer_prachi_verma"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a> <a href="https://leetcode.com/prachiverma04"><img src="https://img.shields.io/badge/LeetCode-280%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a> <a href="mailto:prachiverma0044@gmail.com"><img src="https://img.shields.io/badge/Gmail-Mail%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> </p> <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+👩‍💻 About Me
+js
+const prachi = {
+  role: "Final-Year B.Tech CSE Student",
+  college: "RKGIT, Ghaziabad",
+  graduating: 2027,
+  languages: ["C++", "JavaScript"],
+  building: ["Full-stack apps", "GenAI projects", "RAG pipelines"],
+  leetcode: "280+ problems solved",
+  content: "DSA & System Design on Instagram and YouTube",
+  funFact: "I turn DSA patterns into easy reels 🎬",
+  lookingFor: "SDE opportunities & cool collabs 🤝"
+};
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+🛠️ Tech Stack
+<p align="center"> <img src="https://skillicons.dev/icons?i=cpp,js,react,nodejs,express,mongodb,docker,redis,spring,python,git,github,vercel,vscode&theme=dark" /> </p> <p align="center"> <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" /> <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white" /> <img src="https://img.shields.io/badge/RAG-00b8a9?style=for-the-badge" /> <img src="https://img.shields.io/badge/Multi--Agent_Systems-6C47FF?style=for-the-badge" /> </p> <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+📌 Featured Projects
+<table> <tr> <td width="50%" valign="top"> <h3>📄 PDF RAG Pipeline</h3> Ask questions from your PDFs using retrieval-augmented generation.<br><br> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" /> <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" /> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel" /> </td> <td width="50%" valign="top"> <h3>🤖 Multi-Agent GenAI System</h3> Five AI agents that automate different stages of the SDLC.<br><br> <img src="https://img.shields.io/badge/GenAI-6C47FF?style=flat-square" /> <img src="https://img.shields.io/badge/AI_Agents-00b8a9?style=flat-square" /> </td> </tr> <tr> <td width="50%" valign="top"> <h3>⚡ AI-Driven Adaptive API Rate Limiter</h3> A rate limiter that adapts its limits dynamically using ML.<br><br> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> </td> <td width="50%" valign="top"> <h3>🧠 DSA Tutor</h3> AI-powered platform that helps you learn DSA step by step.<br><br> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" /> </td> </tr> </table>
 
-<p align="center">
-  <b>Final-Year CSE Student | MERN & GenAI Builder | DSA & System Design Educator</b>
-</p>
+🔗 Har project ke title ko apne repo ke link se replace kar dena, jaise [PDF RAG Pipeline](https://github.com/Prachiverma44/repo-name).
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/prachi-verma-sde"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.instagram.com/engineer_prachi_verma"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://leetcode.com/prachiverma04"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-  <a href="mailto:prachiverma0044@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
----
-
-## 👩‍💻 About Me
-
-- 🎓 Final-year B.Tech CSE student at **RKGIT, Ghaziabad** (graduating 2027)
-- 🚀 Building full-stack and GenAI projects with **React, Node.js, MongoDB and Gemini API**
-- 🧠 Solved **280+ problems on LeetCode**, mostly in C++
-- 🎥 I teach **DSA & System Design** on Instagram and YouTube
-- 💬 Open to talk about code, projects and placements. Let's connect!
-
----
-
-## 🛠️ Tech Stack
-
-<p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
-
-**GenAI:** Gemini API • Pinecone • RAG pipelines • Multi-agent systems
-
----
-
-## 📌 Featured Projects
-
-| Project | What it does | Tech |
-|---|---|---|
-| **PDF RAG Pipeline** | Ask questions from your PDFs using retrieval-augmented generation | Node.js, Gemini API, Pinecone, Vercel |
-| **Multi-Agent GenAI System** | Five AI agents that automate different SDLC stages | GenAI, Agents |
-| **AI-Driven Adaptive API Rate Limiter** | Rate limiter that adapts limits using ML | Spring Boot, Redis, Python |
-| **DSA Tutor** | AI-powered DSA learning platform | HTML, CSS, JS, Gemini API |
-
-> 🔗 Har project ka repo link yahan add kar dena (project name ko link bana do).
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Prachiverma44&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prachiverma44&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Prachiverma44&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🌱 Currently
-
-- 🔭 Working on DSA, System Design and my MERN flagship project
-- 📚 Preparing for SDE roles
-- 🎬 Creating tech content to help other students
-
----
-
-<p align="center">
-  ⭐ Agar kuch pasand aaye to repo ko star zaroor karna! <br>
-  <i>Let's talk code!</i> 💻
-</p>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+📊 GitHub Stats
+<p align="center"> <img height="170" src="https://github-readme-stats.vercel.app/api?username=Prachiverma44&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" /> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prachiverma44&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" /> </p> <p align="center"> <img src="https://streak-stats.demolab.com?user=Prachiverma44&theme=tokyonight&hide_border=true&background=0d1117" /> </p> <p align="center"> <img src="https://github-profile-trophy.vercel.app/?username=Prachiverma44&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" /> </p> <p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=Prachiverma44&theme=tokyo-night&hide_border=true&area=true&color=00F5D4&line=00b8a9&point=ffffff" width="100%" /> </p> <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+🌱 Currently
+🔭 Working on DSA, System Design and full-stack + GenAI projects
+📚 Preparing for SDE roles
+🎬 Creating tech content to help other students
+💬 Ask me about C++, DSA, MERN, RAG
+<p align="center"> <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" /> </p> <!-- Footer --> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" /> </p>
