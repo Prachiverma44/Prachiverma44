@@ -1,11 +1,13 @@
 'use strict';
-// DSA Arena: grades visitor answers (GitHub Issues) and rotates the daily problem.
-// No dependencies. Needs Node 18+ (global fetch).
+// DSA Arena v2: grades visitor answers (GitHub Issues), rotates the daily problem,
+// and draws the challenge card + Hall of Fame as SVG. No dependencies. Node 18+.
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 
 const ROOT = path.join(__dirname, '..');
 const README = path.join(ROOT, 'README.md');
+const ASSETS = path.join(ROOT, 'assets');
 const STATE_PATH = path.join(__dirname, 'state.json');
 const PROBLEMS = JSON.parse(fs.readFileSync(path.join(__dirname, 'problems.json'), 'utf8'));
 const state = JSON.parse(fs.readFileSync(STATE_PATH, 'utf8'));
@@ -13,9 +15,60 @@ const state = JSON.parse(fs.readFileSync(STATE_PATH, 'utf8'));
 const repo = process.env.GITHUB_REPOSITORY || 'Prachiverma44/Prachiverma44';
 const token = process.env.GITHUB_TOKEN;
 const today = new Date().toISOString().slice(0, 10);
+const FONT = "'Segoe UI', Roboto, Arial, Helvetica, sans-serif";
 
+// ---------- helpers ----------
 function save() {
   fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2) + '\n');
+}
+function esc(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+function hash(s) {
+  return crypto.createHash('sha1').update(s).digest('hex').slice(0, 8);
+}
+function wrap(text, max) {
+  const words = String(text).split(/\s+/);
+  const lines = [];
+  let cur = '';
+  for (const w of words) {
+    if ((cur + ' ' + w).trim().length > max) {
+      if (cur) lines.push(cur);
+      cur = w;
+    } else {
+      cur = (cur + ' ' + w).trim();
+    }
+  }
+  if (cur) lines.push(cur);
+  return lines;
+}
+function shield(s) {
+  return encodeURIComponent(String(s).replace(/-/g, '--').replace(/_/g, '__').replace(/ /g, '_'));
+}
+function problemById(id) {
+  return PROBLEMS.find((p) => p.id === id);
+}
+function pointsOf(rec) {
+  return rec.solved.reduce((sum, id) => {
+    const p = problemById(id);
+    return sum + (p ? p.points || 10 : 0);
+  }, 0);
+}
+function streakOf(rec) {
+  const days = new Set(rec.days || []);
+  let d = new Date(today + 'T00:00:00Z');
+  if (!days.has(d.toISOString().slice(0, 10))) d = new Date(d.getTime() - 86400000);
+  let n = 0;
+  while (days.has(d.toISOString().slice(0, 10))) {
+    n++;
+    d = new Date(d.getTime() - 86400000);
+  }
+  return n;
+}
+function leaders() {
+  return Object.entries(state.solvers)
+    .map(([u, d]) => ({ u, n: d.solved.length, pts: pointsOf(d), streak: streakOf(d), first: d.first || today }))
+    .sort((a, b) => b.pts - a.pts || b.n - a.n || a.first.localeCompare(b.first));
 }
 
 async function api(method, url, body) {
@@ -41,6 +94,19 @@ async function api(method, url, body) {
   return res.json();
 }
 
+async function fetchAvatar(u) {
+  try {
+    const r = await fetch('https://github.com/' + u + '.png?size=64');
+    if (!r.ok) return null;
+    const buf = Buffer.from(await r.arrayBuffer());
+    const ct = r.headers.get('content-type') || 'image/png';
+    return 'data:' + ct + ';base64,' + buf.toString('base64');
+  } catch (e) {
+    return null;
+  }
+}
+
+// ---------- answer checking ----------
 function normalize(s) {
   return String(s)
     .toLowerCase()
@@ -50,7 +116,6 @@ function normalize(s) {
     .trim()
     .replace(/[.!]+$/, '');
 }
-
 function extractAnswer(body) {
   const text = String(body || '').replace(/\r/g, '');
   const m = text.match(/answer\s*:\s*(.+)/i);
@@ -75,107 +140,247 @@ async function grade() {
   const user = issue.user.login;
   const m = String(issue.title).match(/^arena:\s*(p\d+)/i);
   if (!m) return;
-  const num = issue.number;
-  const prob = PROBLEMS.find((p) => p.id === m[1].toLowerCase());
-  const base = '/repos/' + repo + '/issues/' + num;
+  const base = '/repos/' + repo + '/issues/' + issue.number;
+  const prob = problemById(m[1].toLowerCase());
 
   if (!prob) {
-    await api('POST', base + '/comments', { body: 'Hmm, I could not find that problem. Please use the Submit button on the profile.' });
+    await api('POST', base + '/comments', { body: 'Hmm, I could not find that problem. Please use the buttons on the profile.' });
     await api('PATCH', base, { state: 'closed', state_reason: 'not_planned' });
     return;
   }
 
-  const given = normalize(extractAnswer(issue.body));
+  let given = normalize(extractAnswer(issue.body));
+  if (prob.options && /^[a-d]$/.test(given)) {
+    const opt = prob.options[given.charCodeAt(0) - 97];
+    if (opt !== undefined) given = normalize(opt);
+  }
   const ok = prob.answers.map(normalize).includes(given);
 
   if (ok) {
-    const rec = state.solvers[user] || (state.solvers[user] = { solved: [], first: today });
+    const rec = state.solvers[user] || (state.solvers[user] = { solved: [], first: today, days: [] });
+    if (!rec.days) rec.days = [];
     const isNew = !rec.solved.includes(prob.id);
     if (isNew) rec.solved.push(prob.id);
+    if (!rec.days.includes(today)) rec.days.push(today);
     if (prob.id === PROBLEMS[state.currentIndex].id && !state.todaySolvers.includes(user)) {
       state.todaySolvers.push(user);
     }
+    const streak = streakOf(rec);
     const lines = [
       '✅ **Correct, @' + user + '!**',
       '',
       '**Why:** ' + prob.explanation,
       '',
       isNew
-        ? '🏆 You have now solved **' + rec.solved.length + '** problem(s) and you are on the Hall of Fame. Come back tomorrow for a new one!'
+        ? '🏆 **+' + (prob.points || 10) + ' points!** You now have **' + pointsOf(rec) + '** points' + (streak > 1 ? ' and a 🔥 **' + streak + '-day streak**' : '') + '. Come back tomorrow for a new challenge!'
         : 'You had already solved this one. Try the next challenge tomorrow!'
     ];
     await api('POST', base + '/comments', { body: lines.join('\n') });
     await api('PATCH', base, { state: 'closed', state_reason: 'completed' });
   } else {
     await api('POST', base + '/comments', {
-      body: '❌ Not quite, @' + user + '. Open the hints on the profile and give it another try. You can submit again as many times as you like!'
+      body: '❌ Not quite, @' + user + '. Open the hints on the profile and try again. You can submit as many times as you like!'
     });
     await api('PATCH', base, { state: 'closed', state_reason: 'not_planned' });
   }
 }
 
-function quote(text) {
-  return String(text).split('\n').map((l) => '> ' + l).join('\n');
+// ---------- SVG: challenge card ----------
+function chip(x, y, text, fill, color, opacity) {
+  const w = Math.round(text.length * 9.2 + 28);
+  return {
+    w,
+    svg:
+      '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="28" rx="14" fill="' + fill + '" fill-opacity="' + (opacity || 1) + '"/>' +
+      '<text x="' + (x + w / 2) + '" y="' + (y + 19) + '" text-anchor="middle" font-size="14" font-weight="700" fill="' + color + '">' + esc(text) + '</text>'
+  };
 }
 
-function avatar(u) {
-  return '<a href="https://github.com/' + u + '"><img src="https://github.com/' + u + '.png?size=60" width="44" height="44" alt="' + u + '" title="' + u + '" /></a>';
-}
-
-function buildSection() {
+function cardSvg() {
   const p = PROBLEMS[state.currentIndex];
-  const url = 'https://github.com/' + repo + '/issues/new?title=' + encodeURIComponent('arena: ' + p.id) + '&body=' + encodeURIComponent('Answer: ');
+  const lines = wrap(p.question, 64);
+  const W = 900;
+  const lh = 34;
+  const H = 205 + lines.length * lh + 95;
+  const P = 2 * ((W - 6 - 44) + (H - 6 - 44)) + 2 * Math.PI * 22;
+  const dcol = { Easy: '#2ea043', Medium: '#f5a524', Hard: '#f85149' }[p.difficulty] || '#2ea043';
+
+  let x = 40;
+  const c1 = chip(x, 118, p.topic || 'DSA', '#0f3d3a', '#00F5D4'); x += c1.w + 10;
+  const c2 = chip(x, 118, p.difficulty || 'Easy', dcol, dcol, 0.2); x += c2.w + 10;
+  const c3 = chip(x, 118, '+' + (p.points || 10) + ' pts', '#3a2a63', '#b9a3ff');
+
+  const qLines = lines
+    .map((l, i) => '<text x="64" y="' + (212 + i * lh) + '" font-size="23" fill="#e6f1ff">' + esc(l) + '</text>')
+    .join('\n  ');
+
+  const dots = PROBLEMS.map((_, i) => {
+    const cx = 48 + i * 28;
+    const cy = H - 50;
+    if (i < state.currentIndex) return '<circle cx="' + cx + '" cy="' + cy + '" r="7" fill="#2ea043"/>';
+    if (i === state.currentIndex) {
+      return '<circle cx="' + cx + '" cy="' + cy + '" r="8" fill="#00F5D4"><animate attributeName="r" values="7;11;7" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.5;1" dur="1.8s" repeatCount="indefinite"/></circle>';
+    }
+    return '<circle cx="' + cx + '" cy="' + cy + '" r="6" fill="#1f2a44"/>';
+  }).join('\n  ');
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="${FONT}">
+  <defs>
+    <linearGradient id="bd" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5D4"/><stop offset="50%" stop-color="#7B61FF"/><stop offset="100%" stop-color="#FF6FB5"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#101a2e"/><stop offset="100%" stop-color="#0b1120"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="${W - 6}" height="${H - 6}" rx="22" fill="url(#bg)" stroke="#233044" stroke-width="2"/>
+  <rect x="3" y="3" width="${W - 6}" height="${H - 6}" rx="22" fill="none" stroke="url(#bd)" stroke-width="1.5" stroke-opacity="0.45"/>
+  <rect x="3" y="3" width="${W - 6}" height="${H - 6}" rx="22" fill="none" stroke="url(#bd)" stroke-width="4" stroke-linecap="round" stroke-dasharray="${Math.round(P * 0.16)} ${Math.round(P * 0.84)}">
+    <animate attributeName="stroke-dashoffset" from="0" to="-${Math.round(P)}" dur="7s" repeatCount="indefinite"/>
+  </rect>
+
+  <circle cx="48" cy="52" r="6" fill="#f85149"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+  <text x="64" y="58" font-size="15" font-weight="700" letter-spacing="2" fill="#8aa0c2">LIVE  ·  TODAY'S CHALLENGE</text>
+  <text x="${W - 40}" y="58" text-anchor="end" font-size="15" font-weight="700" letter-spacing="1" fill="#8aa0c2">PROBLEM ${state.currentIndex + 1} / ${PROBLEMS.length}</text>
+
+  <text x="40" y="104" font-size="36" font-weight="800" fill="#ffffff">${esc(p.title)}</text>
+  ${c1.svg}
+  ${c2.svg}
+  ${c3.svg}
+
+  <line x1="40" y1="166" x2="${W - 40}" y2="166" stroke="#233044" stroke-width="1.5"/>
+  <rect x="40" y="186" width="5" height="${lines.length * lh - 6}" rx="2.5" fill="url(#bd)"/>
+  ${qLines}
+
+  ${dots}
+  <text x="${W - 40}" y="${H - 44}" text-anchor="end" font-size="16" font-weight="700" fill="#00F5D4">Pick an option below  ▼</text>
+</svg>`;
+}
+
+// ---------- SVG: Hall of Fame ----------
+function boardSvg(avatars) {
+  const W = 900;
+  const rows = leaders().slice(0, 5);
+  const all = leaders();
+  const totalSolves = all.reduce((s, r) => s + r.n, 0);
+  const accent = ['#f5c542', '#c0c8d4', '#cd7f32', '#3b4a63', '#3b4a63'];
+  const rowH = 64, gap = 10;
+  const startY = 112;
+  const bodyH = rows.length ? rows.length * (rowH + gap) : 120;
+  const todayY = startY + bodyH + 16;
+  const H = todayY + 110;
+  const defs = [];
+  const out = [];
+
+  function avatarEl(u, cx, cy, r, key) {
+    const uri = avatars[u];
+    if (uri) {
+      defs.push('<clipPath id="' + key + '"><circle cx="' + cx + '" cy="' + cy + '" r="' + r + '"/></clipPath>');
+      return '<image href="' + uri + '" xlink:href="' + uri + '" x="' + (cx - r) + '" y="' + (cy - r) + '" width="' + (r * 2) + '" height="' + (r * 2) + '" clip-path="url(#' + key + ')"/>';
+    }
+    return '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="#2d3b55"/><text x="' + cx + '" y="' + (cy + r / 3) + '" text-anchor="middle" font-size="' + Math.round(r) + '" font-weight="700" fill="#e6f1ff">' + esc(u[0].toUpperCase()) + '</text>';
+  }
+
+  if (rows.length) {
+    rows.forEach((r, i) => {
+      const y = startY + i * (rowH + gap);
+      const col = accent[i];
+      const d = (i * 0.25).toFixed(2);
+      out.push(`<g>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;${(0.05 + i * 0.05).toFixed(2)};1" dur="1.2s" fill="freeze"/>
+    <rect x="30" y="${y}" width="${W - 60}" height="${rowH}" rx="14" fill="#111a2c" stroke="${col}" stroke-width="${i < 3 ? 2 : 1}" stroke-opacity="${i < 3 ? 0.9 : 0.6}"/>
+    <circle cx="68" cy="${y + rowH / 2}" r="17" fill="${col}"/>
+    <text x="68" y="${y + rowH / 2 + 6}" text-anchor="middle" font-size="17" font-weight="800" fill="#0b1120">${i + 1}</text>
+    ${avatarEl(r.u, 124, y + rowH / 2, 22, 'av' + i)}
+    <text x="162" y="${y + 29}" font-size="21" font-weight="700" fill="#ffffff">@${esc(r.u)}</text>
+    <text x="162" y="${y + 50}" font-size="14" fill="#8aa0c2">${r.n} problem${r.n === 1 ? '' : 's'} solved</text>
+    ${r.streak > 0 ? '<text x="' + (W - 190) + '" y="' + (y + 40) + '" text-anchor="end" font-size="16" font-weight="700" fill="#ff9f43">🔥 ' + r.streak + '-day streak</text>' : ''}
+    <text x="${W - 50}" y="${y + 41}" text-anchor="end" font-size="25" font-weight="800" fill="#00F5D4">${r.pts} <tspan font-size="14" fill="#8aa0c2">pts</tspan></text>
+  </g>`);
+    });
+  } else {
+    out.push(`<g>
+    <rect x="30" y="${startY}" width="${W - 60}" height="110" rx="14" fill="#111a2c" stroke="#233044" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <text x="450" y="${startY + 48}" text-anchor="middle" font-size="34">👑<animateTransform attributeName="transform" type="translate" values="0,0;0,-8;0,0" dur="2s" repeatCount="indefinite"/></text>
+    <text x="450" y="${startY + 82}" text-anchor="middle" font-size="18" font-weight="600" fill="#e6f1ff">The board is empty. Your name could be here!</text>
+  </g>`);
+  }
+
+  // solved today
+  out.push(`<text x="40" y="${todayY + 24}" font-size="17" font-weight="700" fill="#2ea043">✅ Solved today</text>`);
+  const ts = state.todaySolvers.slice(0, 10);
+  if (ts.length) {
+    ts.forEach((u, i) => {
+      out.push(avatarEl(u, 62 + i * 48, todayY + 68, 19, 'ts' + i));
+    });
+  } else {
+    out.push(`<text x="40" y="${todayY + 62}" font-size="17" fill="#8aa0c2">Nobody yet. Be the first! 🚀</text>`);
+  }
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="${FONT}">
+  <defs>
+    <linearGradient id="bd" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5D4"/><stop offset="50%" stop-color="#7B61FF"/><stop offset="100%" stop-color="#FF6FB5"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#101a2e"/><stop offset="100%" stop-color="#0b1120"/>
+    </linearGradient>
+    ${defs.join('\n    ')}
+  </defs>
+  <rect x="3" y="3" width="${W - 6}" height="${H - 6}" rx="22" fill="url(#bg)" stroke="url(#bd)" stroke-width="2.5"/>
+  <text x="40" y="58" font-size="30" font-weight="800" fill="#ffffff">🏆 Hall of Fame</text>
+  <text x="40" y="86" font-size="15" fill="#8aa0c2">${all.length} solver${all.length === 1 ? '' : 's'}  ·  ${totalSolves} correct answer${totalSolves === 1 ? '' : 's'}  ·  points by difficulty, streaks reward daily play</text>
+  ${out.join('\n  ')}
+</svg>`;
+}
+
+// ---------- README block ----------
+function textUrl(p) {
+  return 'https://github.com/' + repo + '/issues/new?title=' + encodeURIComponent('arena: ' + p.id) + '&body=' + encodeURIComponent('Answer: ');
+}
+function optionUrl(p, opt) {
+  return 'https://github.com/' + repo + '/issues/new?title=' + encodeURIComponent('arena: ' + p.id) + '&body=' + encodeURIComponent('Answer: ' + opt);
+}
+
+function buildSection(hCard, hBoard) {
+  const p = PROBLEMS[state.currentIndex];
   const out = [];
   out.push('<!--ARENA:START-->');
-  out.push('### 🧩 Today\'s challenge: ' + p.title + ' (' + (state.currentIndex + 1) + '/' + PROBLEMS.length + ')');
+  out.push('<p align="center">');
+  out.push('  <a href="' + textUrl(p) + '"><img src="assets/arena-card.svg?v=' + hCard + '" width="100%" alt="Today\'s DSA challenge" /></a>');
+  out.push('</p>');
   out.push('');
-  out.push(quote(p.question));
-  out.push('');
+
   p.hints.forEach((h, i) => {
-    out.push('<details><summary>💡 Hint ' + (i + 1) + '</summary>');
+    out.push('<details><summary>💡 <b>Hint ' + (i + 1) + '</b> (click to reveal)</summary>');
     out.push('');
-    out.push(h);
+    out.push('&nbsp;&nbsp;&nbsp;&nbsp;' + h);
     out.push('');
     out.push('</details>');
     out.push('');
   });
-  out.push('<p align="center"><a href="' + url + '"><img src="https://img.shields.io/badge/Submit_your_answer-Open_an_issue_and_hit_Submit-00b8a9?style=for-the-badge&logo=github&logoColor=white" alt="Submit your answer" /></a></p>');
-  out.push('');
-  out.push('<p align="center"><i>A bot checks your answer within a minute. Keep the text <code>Answer:</code> and type your answer after it.</i></p>');
-  out.push('');
 
-  out.push('#### ✅ Solved today');
+  out.push('<p align="center"><b>👇 Think first, then pick your answer. One click opens a pre-filled issue, just press "Submit new issue".</b></p>');
   out.push('');
-  if (state.todaySolvers.length) {
-    out.push('<p>' + state.todaySolvers.map(avatar).join(' ') + '</p>');
-  } else {
-    out.push('Nobody yet. Be the first! 🚀');
-  }
+  out.push('<p align="center">');
+  (p.options || []).forEach((opt, i) => {
+    const letter = String.fromCharCode(65 + i);
+    out.push('  <a href="' + optionUrl(p, opt) + '"><img src="https://img.shields.io/badge/' + shield(letter) + '-' + shield(opt) + '-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option ' + letter + ': ' + esc(opt) + '" /></a>');
+  });
+  out.push('</p>');
   out.push('');
-
-  out.push('#### 🏆 Hall of Fame');
+  out.push('<p align="center"><sub>Prefer typing? <a href="' + textUrl(p) + '">Answer manually</a>. A bot checks your answer within a minute.</sub></p>');
   out.push('');
-  const rows = Object.entries(state.solvers)
-    .map(([u, d]) => ({ u, n: d.solved.length, first: d.first }))
-    .sort((a, b) => b.n - a.n || a.first.localeCompare(b.first))
-    .slice(0, 5);
-  if (rows.length) {
-    const medals = ['🥇', '🥈', '🥉', '4️⃣', '5️⃣'];
-    out.push('<table>');
-    rows.forEach((r, i) => {
-      out.push('  <tr><td>' + medals[i] + '</td><td>' + avatar(r.u) + '</td><td><a href="https://github.com/' + r.u + '">@' + r.u + '</a></td><td><b>' + r.n + '</b> solved</td></tr>');
-    });
-    out.push('</table>');
-  } else {
-    out.push('The board is empty. Your name could be here! 👑');
-  }
+  out.push('<p align="center">');
+  out.push('  <a href="https://github.com/' + repo.split('/')[0] + '"><img src="assets/arena-board.svg?v=' + hBoard + '" width="100%" alt="Hall of Fame" /></a>');
+  out.push('</p>');
   out.push('');
 
   if (state.yesterdayIndex !== null && state.yesterdayIndex !== undefined) {
     const y = PROBLEMS[state.yesterdayIndex];
-    out.push('<details><summary>📖 Yesterday\'s solution: ' + y.title + '</summary>');
+    out.push('<details><summary>📖 <b>Yesterday\'s solution:</b> ' + y.title + '</summary>');
     out.push('');
-    out.push('**Answer: ' + y.answers[0] + '**. ' + y.explanation);
+    out.push('&nbsp;&nbsp;&nbsp;&nbsp;**Answer: ' + y.answers[0] + '**. ' + y.explanation);
     out.push('');
     out.push('</details>');
     out.push('');
@@ -184,20 +389,30 @@ function buildSection() {
   return out.join('\n');
 }
 
-function updateReadme() {
+async function render() {
+  fs.mkdirSync(ASSETS, { recursive: true });
+  const card = cardSvg();
+  const users = Array.from(new Set(leaders().slice(0, 5).map((r) => r.u).concat(state.todaySolvers.slice(0, 10))));
+  const avatars = {};
+  await Promise.all(users.map(async (u) => { avatars[u] = await fetchAvatar(u); }));
+  const board = boardSvg(avatars);
+  fs.writeFileSync(path.join(ASSETS, 'arena-card.svg'), card);
+  fs.writeFileSync(path.join(ASSETS, 'arena-board.svg'), board);
+
   const s = fs.readFileSync(README, 'utf8');
   const re = /<!--ARENA:START-->[\s\S]*<!--ARENA:END-->/;
   if (!re.test(s)) {
     console.error('ARENA markers not found in README.md');
     process.exit(1);
   }
-  fs.writeFileSync(README, s.replace(re, () => buildSection()));
+  fs.writeFileSync(README, s.replace(re, () => buildSection(hash(card), hash(board))));
 }
 
 (async () => {
-  const mode = process.argv[2] || (process.env.GITHUB_EVENT_NAME === 'issues' ? 'grade' : 'rotate');
+  const ev = process.env.GITHUB_EVENT_NAME;
+  const mode = process.argv[2] || (ev === 'issues' ? 'grade' : ev === 'schedule' ? 'rotate' : 'render');
   if (mode === 'grade') await grade();
   else if (mode === 'rotate') rotate();
   save();
-  updateReadme();
+  await render();
 })();
