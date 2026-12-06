@@ -155,7 +155,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <a href="https://github.com/Prachiverma44"><img src="https://streak-stats.demolab.com?user=Prachiverma44&theme=tokyonight&hide_border=true&background=0d1117" /></a>
+  <a href="https://github.com/Prachiverma44"><img src="https://streak-stats.demolab.com?user=Prachiverma44&theme=tokyonight&hide_border=true&background=0d1117&v=2" /></a>
 </p>
 
 <a href="https://github.com/Prachiverma44"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"></a>
