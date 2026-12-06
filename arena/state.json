@@ -5,7 +5,8 @@
   "todaySolvers": [
     "Prachiverma44",
     "drawliin",
-    "AkshatSinghNayal"
+    "AkshatSinghNayal",
+    "mo-farooq"
   ],
   "solvers": {
     "Prachiverma44": {
@@ -28,6 +29,15 @@
       ]
     },
     "AkshatSinghNayal": {
+      "solved": [
+        "p2"
+      ],
+      "first": "2026-12-06",
+      "days": [
+        "2026-12-06"
+      ]
+    },
+    "mo-farooq": {
       "solved": [
         "p2"
       ],
