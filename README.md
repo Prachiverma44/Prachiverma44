@@ -85,11 +85,13 @@ The answer is floor(log2 n) + 1. Compute log2(1000) first.
 
 #### ✅ Solved today
 
-Nobody yet. Be the first! 🚀
+<p><a href="https://github.com/Prachiverma44"><img src="https://github.com/Prachiverma44.png?size=60" width="44" height="44" alt="Prachiverma44" title="Prachiverma44" /></a></p>
 
 #### 🏆 Hall of Fame
 
-The board is empty. Your name could be here! 👑
+<table>
+  <tr><td>🥇</td><td><a href="https://github.com/Prachiverma44"><img src="https://github.com/Prachiverma44.png?size=60" width="44" height="44" alt="Prachiverma44" title="Prachiverma44" /></a></td><td><a href="https://github.com/Prachiverma44">@Prachiverma44</a></td><td><b>1</b> solved</td></tr>
+</table>
 
 <!--ARENA:END-->
 

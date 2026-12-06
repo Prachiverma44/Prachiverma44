@@ -2,6 +2,15 @@
   "currentIndex": 0,
   "yesterdayIndex": null,
   "date": "2026-12-05",
-  "todaySolvers": [],
-  "solvers": {}
+  "todaySolvers": [
+    "Prachiverma44"
+  ],
+  "solvers": {
+    "Prachiverma44": {
+      "solved": [
+        "p1"
+      ],
+      "first": "2026-12-06"
+    }
+  }
 }
