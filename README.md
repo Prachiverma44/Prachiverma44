@@ -42,16 +42,6 @@
 
 <a href="https://github.com/Prachiverma44"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"></a>
 
-## 🎬 DSA in Motion
-
-<p align="center">
-  <a href="https://www.youtube.com/@Prachi_verma_04"><img src="assets/binary-search.svg" width="100%" alt="Binary search animation" /></a>
-</p>
-
-<p align="center"><i>I explain DSA patterns visually. The full series is on YouTube and Instagram 🎥</i></p>
-
-<a href="https://github.com/Prachiverma44"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"></a>
-
 ## 🏟️ DSA Arena
 
 <p align="center"><i>Solve today's puzzle right from my profile. A bot checks your answer and puts you on my Hall of Fame 🏆</i></p>
@@ -85,13 +75,11 @@ The answer is floor(log2 n) + 1. Compute log2(1000) first.
 
 #### ✅ Solved today
 
-<p><a href="https://github.com/Prachiverma44"><img src="https://github.com/Prachiverma44.png?size=60" width="44" height="44" alt="Prachiverma44" title="Prachiverma44" /></a></p>
+Nobody yet. Be the first! 🚀
 
 #### 🏆 Hall of Fame
 
-<table>
-  <tr><td>🥇</td><td><a href="https://github.com/Prachiverma44"><img src="https://github.com/Prachiverma44.png?size=60" width="44" height="44" alt="Prachiverma44" title="Prachiverma44" /></a></td><td><a href="https://github.com/Prachiverma44">@Prachiverma44</a></td><td><b>1</b> solved</td></tr>
-</table>
+The board is empty. Your name could be here! 👑
 
 <!--ARENA:END-->
 
