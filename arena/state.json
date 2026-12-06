@@ -4,7 +4,8 @@
   "date": "2026-12-06",
   "todaySolvers": [
     "Prachiverma44",
-    "drawliin"
+    "drawliin",
+    "AkshatSinghNayal"
   ],
   "solvers": {
     "Prachiverma44": {
@@ -18,6 +19,15 @@
       ]
     },
     "drawliin": {
+      "solved": [
+        "p2"
+      ],
+      "first": "2026-12-06",
+      "days": [
+        "2026-12-06"
+      ]
+    },
+    "AkshatSinghNayal": {
       "solved": [
         "p2"
       ],

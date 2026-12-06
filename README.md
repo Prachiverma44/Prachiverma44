@@ -81,7 +81,7 @@
 <p align="center"><sub>Prefer typing? <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p2&body=Answer%3A%20">Answer manually</a>. A bot checks your answer within a minute.</sub></p>
 
 <p align="center">
-  <a href="https://github.com/Prachiverma44"><img src="assets/arena-board.svg?v=6d734c80" width="100%" alt="Hall of Fame" /></a>
+  <a href="https://github.com/Prachiverma44"><img src="assets/arena-board.svg?v=9634ed63" width="100%" alt="Hall of Fame" /></a>
 </p>
 
 <details><summary>📖 <b>Yesterday's solution:</b> Binary Search Worst Case</summary>
