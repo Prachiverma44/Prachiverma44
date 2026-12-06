@@ -47,29 +47,29 @@
 <p align="center"><i>Solve today's puzzle right from my profile. A bot checks your answer and puts you on my Hall of Fame 🏆</i></p>
 
 <!--ARENA:START-->
-### 🧩 Today's challenge: Binary Search Worst Case (1/7)
+### 🧩 Today's challenge: Stack Detective (2/7)
 
-> A sorted array has 1000 elements. In the worst case, how many comparisons does binary search need to find an element (or decide it is missing)?
+> Start with an empty stack. Do: push 1, push 2, push 3, pop, push 4, pop, pop. What element is on top of the stack at the end?
 
 <details><summary>💡 Hint 1</summary>
 
-Every comparison throws away half of the remaining elements.
+A stack is LIFO: the last element in is the first one out.
 
 </details>
 
 <details><summary>💡 Hint 2</summary>
 
-How many times can you halve 1000 until only 1 element is left?
+Write the stack after every single operation.
 
 </details>
 
 <details><summary>💡 Hint 3</summary>
 
-The answer is floor(log2 n) + 1. Compute log2(1000) first.
+After push 1,2,3 and a pop you have [1, 2]. Continue from there.
 
 </details>
 
-<p align="center"><a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p1&body=Answer%3A%20"><img src="https://img.shields.io/badge/Submit_your_answer-Open_an_issue_and_hit_Submit-00b8a9?style=for-the-badge&logo=github&logoColor=white" alt="Submit your answer" /></a></p>
+<p align="center"><a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p2&body=Answer%3A%20"><img src="https://img.shields.io/badge/Submit_your_answer-Open_an_issue_and_hit_Submit-00b8a9?style=for-the-badge&logo=github&logoColor=white" alt="Submit your answer" /></a></p>
 
 <p align="center"><i>A bot checks your answer within a minute. Keep the text <code>Answer:</code> and type your answer after it.</i></p>
 
@@ -79,7 +79,15 @@ Nobody yet. Be the first! 🚀
 
 #### 🏆 Hall of Fame
 
-The board is empty. Your name could be here! 👑
+<table>
+  <tr><td>🥇</td><td><a href="https://github.com/Prachiverma44"><img src="https://github.com/Prachiverma44.png?size=60" width="44" height="44" alt="Prachiverma44" title="Prachiverma44" /></a></td><td><a href="https://github.com/Prachiverma44">@Prachiverma44</a></td><td><b>1</b> solved</td></tr>
+</table>
+
+<details><summary>📖 Yesterday's solution: Binary Search Worst Case</summary>
+
+**Answer: 10**. log2(1000) is about 9.97, so floor(log2 1000) + 1 = 10. That is why searching a million items takes only about 20 steps.
+
+</details>
 
 <!--ARENA:END-->
 

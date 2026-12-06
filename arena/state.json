@@ -1,10 +1,8 @@
 {
-  "currentIndex": 0,
-  "yesterdayIndex": null,
-  "date": "2026-12-05",
-  "todaySolvers": [
-    "Prachiverma44"
-  ],
+  "currentIndex": 1,
+  "yesterdayIndex": 0,
+  "date": "2026-12-06",
+  "todaySolvers": [],
   "solvers": {
     "Prachiverma44": {
       "solved": [
