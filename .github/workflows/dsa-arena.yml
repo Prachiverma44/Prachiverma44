@@ -35,5 +35,5 @@ jobs:
         run: |
           git config user.name "dsa-arena-bot"
           git config user.email "dsa-arena-bot@users.noreply.github.com"
-          git add README.md arena/state.json
+          git add README.md arena/state.json assets/arena-card.svg assets/arena-board.svg
           git diff --staged --quiet || (git commit -m "chore: update DSA Arena" && git push)
