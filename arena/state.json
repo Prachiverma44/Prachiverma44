@@ -7,17 +7,20 @@
     "RishabhGupta949",
     "AshwinKumarL",
     "pragya638",
-    "Elphast24"
+    "Elphast24",
+    "Prachiverma44"
   ],
   "solvers": {
     "Prachiverma44": {
       "solved": [
         "p1",
-        "p2"
+        "p2",
+        "p3"
       ],
       "first": "2026-12-06",
       "days": [
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ]
     },
     "drawliin": {
