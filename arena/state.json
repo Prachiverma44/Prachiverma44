@@ -8,7 +8,8 @@
     "AshwinKumarL",
     "pragya638",
     "Elphast24",
-    "Prachiverma44"
+    "Prachiverma44",
+    "PaliiiXRAY"
   ],
   "solvers": {
     "Prachiverma44": {
@@ -87,6 +88,15 @@
       ]
     },
     "Elphast24": {
+      "solved": [
+        "p3"
+      ],
+      "first": "2026-12-07",
+      "days": [
+        "2026-12-07"
+      ]
+    },
+    "PaliiiXRAY": {
       "solved": [
         "p3"
       ],

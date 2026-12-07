@@ -81,7 +81,7 @@
 <p align="center"><sub>Prefer typing? <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p3&body=Answer%3A%20">Answer manually</a>. A bot checks your answer within a minute.</sub></p>
 
 <p align="center">
-  <a href="https://github.com/Prachiverma44"><img src="assets/arena-board.svg?v=9caf3928" width="100%" alt="Hall of Fame" /></a>
+  <a href="https://github.com/Prachiverma44"><img src="assets/arena-board.svg?v=52b28fb6" width="100%" alt="Hall of Fame" /></a>
 </p>
 
 <details><summary>📖 <b>Yesterday's solution:</b> Stack Detective</summary>
