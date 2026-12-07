@@ -6,7 +6,8 @@
     "santhosh-ek2007-zen",
     "RishabhGupta949",
     "AshwinKumarL",
-    "pragya638"
+    "pragya638",
+    "Elphast24"
   ],
   "solvers": {
     "Prachiverma44": {
@@ -74,6 +75,15 @@
       ]
     },
     "pragya638": {
+      "solved": [
+        "p3"
+      ],
+      "first": "2026-12-07",
+      "days": [
+        "2026-12-07"
+      ]
+    },
+    "Elphast24": {
       "solved": [
         "p3"
       ],
