@@ -3,7 +3,8 @@
   "yesterdayIndex": 1,
   "date": "2026-12-07",
   "todaySolvers": [
-    "santhosh-ek2007-zen"
+    "santhosh-ek2007-zen",
+    "RishabhGupta949"
   ],
   "solvers": {
     "Prachiverma44": {
@@ -44,6 +45,15 @@
       ]
     },
     "santhosh-ek2007-zen": {
+      "solved": [
+        "p3"
+      ],
+      "first": "2026-12-07",
+      "days": [
+        "2026-12-07"
+      ]
+    },
+    "RishabhGupta949": {
       "solved": [
         "p3"
       ],
