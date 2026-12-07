@@ -1,13 +1,8 @@
 {
-  "currentIndex": 1,
-  "yesterdayIndex": 0,
-  "date": "2026-12-06",
-  "todaySolvers": [
-    "Prachiverma44",
-    "drawliin",
-    "AkshatSinghNayal",
-    "mo-farooq"
-  ],
+  "currentIndex": 2,
+  "yesterdayIndex": 1,
+  "date": "2026-12-07",
+  "todaySolvers": [],
   "solvers": {
     "Prachiverma44": {
       "solved": [
