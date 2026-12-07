@@ -4,7 +4,8 @@
   "date": "2026-12-07",
   "todaySolvers": [
     "santhosh-ek2007-zen",
-    "RishabhGupta949"
+    "RishabhGupta949",
+    "AshwinKumarL"
   ],
   "solvers": {
     "Prachiverma44": {
@@ -54,6 +55,15 @@
       ]
     },
     "RishabhGupta949": {
+      "solved": [
+        "p3"
+      ],
+      "first": "2026-12-07",
+      "days": [
+        "2026-12-07"
+      ]
+    },
+    "AshwinKumarL": {
       "solved": [
         "p3"
       ],
