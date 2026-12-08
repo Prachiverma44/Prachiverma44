@@ -48,45 +48,45 @@
 
 <!--ARENA:START-->
 <p align="center">
-  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p3&body=Answer%3A%20"><img src="assets/arena-card.svg?v=2d30d73b" width="100%" alt="Today's DSA challenge" /></a>
+  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p4&body=Answer%3A%20"><img src="assets/arena-card.svg?v=cdc82ab9" width="100%" alt="Today's DSA challenge" /></a>
 </p>
 
 <details><summary>💡 <b>Hint 1</b> (click to reveal)</summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A queue is FIFO: the first element in is the first one out.
+&nbsp;&nbsp;&nbsp;&nbsp;Do not recompute each window from scratch.
 
 </details>
 
 <details><summary>💡 <b>Hint 2</b> (click to reveal)</summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Dequeue removes from the front, enqueue adds at the back.
+&nbsp;&nbsp;&nbsp;&nbsp;Slide the window: add the new element, subtract the one that leaves.
 
 </details>
 
 <details><summary>💡 <b>Hint 3</b> (click to reveal)</summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;After the first dequeue the queue is [8, 2].
+&nbsp;&nbsp;&nbsp;&nbsp;The window sums are 8, 7, 9 and one more. Find the largest.
 
 </details>
 
 <p align="center"><b>👇 Think first, then pick your answer. One click opens a pre-filled issue, just press "Submit new issue".</b></p>
 
 <p align="center">
-  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p3&body=Answer%3A%202"><img src="https://img.shields.io/badge/A-2-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option A: 2" /></a>
-  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p3&body=Answer%3A%205"><img src="https://img.shields.io/badge/B-5-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option B: 5" /></a>
-  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p3&body=Answer%3A%208"><img src="https://img.shields.io/badge/C-8-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option C: 8" /></a>
-  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p3&body=Answer%3A%209"><img src="https://img.shields.io/badge/D-9-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option D: 9" /></a>
+  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p4&body=Answer%3A%208"><img src="https://img.shields.io/badge/A-8-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option A: 8" /></a>
+  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p4&body=Answer%3A%209"><img src="https://img.shields.io/badge/B-9-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option B: 9" /></a>
+  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p4&body=Answer%3A%2010"><img src="https://img.shields.io/badge/C-10-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option C: 10" /></a>
+  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p4&body=Answer%3A%2011"><img src="https://img.shields.io/badge/D-11-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option D: 11" /></a>
 </p>
 
-<p align="center"><sub>Prefer typing? <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p3&body=Answer%3A%20">Answer manually</a>. A bot checks your answer within a minute.</sub></p>
+<p align="center"><sub>Prefer typing? <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p4&body=Answer%3A%20">Answer manually</a>. A bot checks your answer within a minute.</sub></p>
 
 <p align="center">
-  <a href="https://github.com/Prachiverma44"><img src="assets/arena-board.svg?v=52b28fb6" width="100%" alt="Hall of Fame" /></a>
+  <a href="https://github.com/Prachiverma44"><img src="assets/arena-board.svg?v=3430652e" width="100%" alt="Hall of Fame" /></a>
 </p>
 
-<details><summary>📖 <b>Yesterday's solution:</b> Stack Detective</summary>
+<details><summary>📖 <b>Yesterday's solution:</b> Queue Shuffle</summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Answer: 1**. [1] -> [1,2] -> [1,2,3] -> pop 3 -> [1,2] -> push 4 -> [1,2,4] -> pop 4 -> [1,2] -> pop 2 -> [1]. The top is 1.
+&nbsp;&nbsp;&nbsp;&nbsp;**Answer: 2**. [5,8,2] -> dequeue 5 -> [8,2] -> enqueue 9 -> [8,2,9] -> dequeue 8 -> [2,9]. The front is 2.
 
 </details>
 

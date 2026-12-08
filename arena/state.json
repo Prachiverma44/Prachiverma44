@@ -1,16 +1,8 @@
 {
-  "currentIndex": 2,
-  "yesterdayIndex": 1,
-  "date": "2026-12-07",
-  "todaySolvers": [
-    "santhosh-ek2007-zen",
-    "RishabhGupta949",
-    "AshwinKumarL",
-    "pragya638",
-    "Elphast24",
-    "Prachiverma44",
-    "PaliiiXRAY"
-  ],
+  "currentIndex": 3,
+  "yesterdayIndex": 2,
+  "date": "2026-12-08",
+  "todaySolvers": [],
   "solvers": {
     "Prachiverma44": {
       "solved": [
