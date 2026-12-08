@@ -2,18 +2,22 @@
   "currentIndex": 3,
   "yesterdayIndex": 2,
   "date": "2026-12-08",
-  "todaySolvers": [],
+  "todaySolvers": [
+    "Prachiverma44"
+  ],
   "solvers": {
     "Prachiverma44": {
       "solved": [
         "p1",
         "p2",
-        "p3"
+        "p3",
+        "p4"
       ],
       "first": "2026-12-06",
       "days": [
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ]
     },
     "drawliin": {
