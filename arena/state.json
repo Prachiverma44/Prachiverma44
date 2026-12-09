@@ -1,11 +1,8 @@
 {
-  "currentIndex": 3,
-  "yesterdayIndex": 2,
-  "date": "2026-12-08",
-  "todaySolvers": [
-    "Prachiverma44",
-    "Shruti2410-code"
-  ],
+  "currentIndex": 4,
+  "yesterdayIndex": 3,
+  "date": "2026-12-09",
+  "todaySolvers": [],
   "solvers": {
     "Prachiverma44": {
       "solved": [
