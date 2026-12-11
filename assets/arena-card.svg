@@ -15,24 +15,24 @@
 
   <circle cx="48" cy="52" r="6" fill="#f85149"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
   <text x="64" y="58" font-size="15" font-weight="700" letter-spacing="2" fill="#8aa0c2">LIVE  ·  TODAY'S CHALLENGE</text>
-  <text x="860" y="58" text-anchor="end" font-size="15" font-weight="700" letter-spacing="1" fill="#8aa0c2">PROBLEM 6 / 7</text>
+  <text x="860" y="58" text-anchor="end" font-size="15" font-weight="700" letter-spacing="1" fill="#8aa0c2">PROBLEM 7 / 7</text>
 
-  <text x="40" y="104" font-size="36" font-weight="800" fill="#ffffff">Count the Prints</text>
-  <rect x="40" y="118" width="166" height="28" rx="14" fill="#0f3d3a" fill-opacity="1"/><text x="123" y="137" text-anchor="middle" font-size="14" font-weight="700" fill="#00F5D4">Time Complexity</text>
-  <rect x="216" y="118" width="65" height="28" rx="14" fill="#2ea043" fill-opacity="0.2"/><text x="248.5" y="137" text-anchor="middle" font-size="14" font-weight="700" fill="#2ea043">Easy</text>
-  <rect x="291" y="118" width="92" height="28" rx="14" fill="#3a2a63" fill-opacity="1"/><text x="337" y="137" text-anchor="middle" font-size="14" font-weight="700" fill="#b9a3ff">+10 pts</text>
+  <text x="40" y="104" font-size="36" font-weight="800" fill="#ffffff">Perfect Tree Height</text>
+  <rect x="40" y="118" width="74" height="28" rx="14" fill="#0f3d3a" fill-opacity="1"/><text x="77" y="137" text-anchor="middle" font-size="14" font-weight="700" fill="#00F5D4">Trees</text>
+  <rect x="124" y="118" width="65" height="28" rx="14" fill="#2ea043" fill-opacity="0.2"/><text x="156.5" y="137" text-anchor="middle" font-size="14" font-weight="700" fill="#2ea043">Easy</text>
+  <rect x="199" y="118" width="92" height="28" rx="14" fill="#3a2a63" fill-opacity="1"/><text x="245" y="137" text-anchor="middle" font-size="14" font-weight="700" fill="#b9a3ff">+10 pts</text>
 
   <line x1="40" y1="166" x2="860" y2="166" stroke="#233044" stroke-width="1.5"/>
   <rect x="40" y="186" width="5" height="62" rx="2.5" fill="url(#bd)"/>
-  <text x="64" y="212" font-size="23" fill="#e6f1ff">for i in 1..n: for j in 1..i: print(i, j). How many times is</text>
-  <text x="64" y="246" font-size="23" fill="#e6f1ff">print executed when n = 10?</text>
+  <text x="64" y="212" font-size="23" fill="#e6f1ff">A perfect binary tree has 15 nodes. What is its height, counted</text>
+  <text x="64" y="246" font-size="23" fill="#e6f1ff">in edges from the root to the deepest leaf?</text>
 
   <circle cx="48" cy="318" r="7" fill="#2ea043"/>
   <circle cx="76" cy="318" r="7" fill="#2ea043"/>
   <circle cx="104" cy="318" r="7" fill="#2ea043"/>
   <circle cx="132" cy="318" r="7" fill="#2ea043"/>
   <circle cx="160" cy="318" r="7" fill="#2ea043"/>
-  <circle cx="188" cy="318" r="8" fill="#00F5D4"><animate attributeName="r" values="7;11;7" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.5;1" dur="1.8s" repeatCount="indefinite"/></circle>
-  <circle cx="216" cy="318" r="6" fill="#1f2a44"/>
+  <circle cx="188" cy="318" r="7" fill="#2ea043"/>
+  <circle cx="216" cy="318" r="8" fill="#00F5D4"><animate attributeName="r" values="7;11;7" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.5;1" dur="1.8s" repeatCount="indefinite"/></circle>
   <text x="860" y="324" text-anchor="end" font-size="16" font-weight="700" fill="#00F5D4">Pick an option below  ▼</text>
 </svg>

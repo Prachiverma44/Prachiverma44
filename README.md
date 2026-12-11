@@ -48,45 +48,45 @@
 
 <!--ARENA:START-->
 <p align="center">
-  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p6&body=Answer%3A%20"><img src="assets/arena-card.svg?v=01052666" width="100%" alt="Today's DSA challenge" /></a>
+  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p7&body=Answer%3A%20"><img src="assets/arena-card.svg?v=d0ab4e96" width="100%" alt="Today's DSA challenge" /></a>
 </p>
 
 <details><summary>💡 <b>Hint 1</b> (click to reveal)</summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;The inner loop runs i times for each i.
+&nbsp;&nbsp;&nbsp;&nbsp;A perfect binary tree with h levels has 2^h - 1 nodes.
 
 </details>
 
 <details><summary>💡 <b>Hint 2</b> (click to reveal)</summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;That is 1 + 2 + 3 + ... + n.
+&nbsp;&nbsp;&nbsp;&nbsp;Find the number of levels for 15 nodes.
 
 </details>
 
 <details><summary>💡 <b>Hint 3</b> (click to reveal)</summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Use the formula n(n+1)/2.
+&nbsp;&nbsp;&nbsp;&nbsp;Height in edges = levels - 1.
 
 </details>
 
 <p align="center"><b>👇 Think first, then pick your answer. One click opens a pre-filled issue, just press "Submit new issue".</b></p>
 
 <p align="center">
-  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p6&body=Answer%3A%2045"><img src="https://img.shields.io/badge/A-45-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option A: 45" /></a>
-  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p6&body=Answer%3A%2050"><img src="https://img.shields.io/badge/B-50-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option B: 50" /></a>
-  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p6&body=Answer%3A%2055"><img src="https://img.shields.io/badge/C-55-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option C: 55" /></a>
-  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p6&body=Answer%3A%20100"><img src="https://img.shields.io/badge/D-100-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option D: 100" /></a>
+  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p7&body=Answer%3A%202"><img src="https://img.shields.io/badge/A-2-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option A: 2" /></a>
+  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p7&body=Answer%3A%203"><img src="https://img.shields.io/badge/B-3-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option B: 3" /></a>
+  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p7&body=Answer%3A%204"><img src="https://img.shields.io/badge/C-4-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option C: 4" /></a>
+  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p7&body=Answer%3A%207"><img src="https://img.shields.io/badge/D-7-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option D: 7" /></a>
 </p>
 
-<p align="center"><sub>Prefer typing? <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p6&body=Answer%3A%20">Answer manually</a>. A bot checks your answer within a minute.</sub></p>
+<p align="center"><sub>Prefer typing? <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p7&body=Answer%3A%20">Answer manually</a>. A bot checks your answer within a minute.</sub></p>
 
 <p align="center">
-  <a href="https://github.com/Prachiverma44"><img src="assets/arena-board.svg?v=02af948b" width="100%" alt="Hall of Fame" /></a>
+  <a href="https://github.com/Prachiverma44"><img src="assets/arena-board.svg?v=0f986249" width="100%" alt="Hall of Fame" /></a>
 </p>
 
-<details><summary>📖 <b>Yesterday's solution:</b> Two Pointers Pairs</summary>
+<details><summary>📖 <b>Yesterday's solution:</b> Count the Prints</summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Answer: 2**. 1 + 11 = 12 and 4 + 8 = 12. No other pair works, so the answer is 2.
+&nbsp;&nbsp;&nbsp;&nbsp;**Answer: 55**. 1 + 2 + ... + 10 = 10 x 11 / 2 = 55. In general it is n(n+1)/2, which is O(n^2).
 
 </details>
 
