@@ -48,45 +48,45 @@
 
 <!--ARENA:START-->
 <p align="center">
-  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p1&body=Answer%3A%20"><img src="assets/arena-card.svg?v=7577e328" width="100%" alt="Today's DSA challenge" /></a>
+  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p2&body=Answer%3A%20"><img src="assets/arena-card.svg?v=e62ad657" width="100%" alt="Today's DSA challenge" /></a>
 </p>
 
 <details><summary>💡 <b>Hint 1</b> (click to reveal)</summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Every comparison throws away half of the remaining elements.
+&nbsp;&nbsp;&nbsp;&nbsp;A stack is LIFO: the last element in is the first one out.
 
 </details>
 
 <details><summary>💡 <b>Hint 2</b> (click to reveal)</summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;How many times can you halve 1000 until only 1 element is left?
+&nbsp;&nbsp;&nbsp;&nbsp;Write the stack after every single operation.
 
 </details>
 
 <details><summary>💡 <b>Hint 3</b> (click to reveal)</summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;The answer is floor(log2 n) + 1. Compute log2(1000) first.
+&nbsp;&nbsp;&nbsp;&nbsp;After push 1,2,3 and a pop you have [1, 2]. Continue from there.
 
 </details>
 
 <p align="center"><b>👇 Think first, then pick your answer. One click opens a pre-filled issue, just press "Submit new issue".</b></p>
 
 <p align="center">
-  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p1&body=Answer%3A%209"><img src="https://img.shields.io/badge/A-9-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option A: 9" /></a>
-  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p1&body=Answer%3A%2010"><img src="https://img.shields.io/badge/B-10-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option B: 10" /></a>
-  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p1&body=Answer%3A%2011"><img src="https://img.shields.io/badge/C-11-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option C: 11" /></a>
-  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p1&body=Answer%3A%201000"><img src="https://img.shields.io/badge/D-1000-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option D: 1000" /></a>
+  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p2&body=Answer%3A%201"><img src="https://img.shields.io/badge/A-1-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option A: 1" /></a>
+  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p2&body=Answer%3A%202"><img src="https://img.shields.io/badge/B-2-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option B: 2" /></a>
+  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p2&body=Answer%3A%203"><img src="https://img.shields.io/badge/C-3-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option C: 3" /></a>
+  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p2&body=Answer%3A%204"><img src="https://img.shields.io/badge/D-4-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option D: 4" /></a>
 </p>
 
-<p align="center"><sub>Prefer typing? <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p1&body=Answer%3A%20">Answer manually</a>. A bot checks your answer within a minute.</sub></p>
+<p align="center"><sub>Prefer typing? <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p2&body=Answer%3A%20">Answer manually</a>. A bot checks your answer within a minute.</sub></p>
 
 <p align="center">
   <a href="https://github.com/Prachiverma44"><img src="assets/arena-board.svg?v=0f986249" width="100%" alt="Hall of Fame" /></a>
 </p>
 
-<details><summary>📖 <b>Yesterday's solution:</b> Perfect Tree Height</summary>
+<details><summary>📖 <b>Yesterday's solution:</b> Binary Search Worst Case</summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Answer: 3**. 2^4 - 1 = 15, so there are 4 levels. Height in edges is 4 - 1 = 3.
+&nbsp;&nbsp;&nbsp;&nbsp;**Answer: 10**. log2(1000) is about 9.97, so floor(log2 1000) + 1 = 10. That is why searching a million items takes only about 20 steps.
 
 </details>
 
