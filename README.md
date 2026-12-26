@@ -48,45 +48,45 @@
 
 <!--ARENA:START-->
 <p align="center">
-  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p7&body=Answer%3A%20"><img src="assets/arena-card.svg?v=d0ab4e96" width="100%" alt="Today's DSA challenge" /></a>
+  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p1&body=Answer%3A%20"><img src="assets/arena-card.svg?v=7577e328" width="100%" alt="Today's DSA challenge" /></a>
 </p>
 
 <details><summary>💡 <b>Hint 1</b> (click to reveal)</summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A perfect binary tree with h levels has 2^h - 1 nodes.
+&nbsp;&nbsp;&nbsp;&nbsp;Every comparison throws away half of the remaining elements.
 
 </details>
 
 <details><summary>💡 <b>Hint 2</b> (click to reveal)</summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Find the number of levels for 15 nodes.
+&nbsp;&nbsp;&nbsp;&nbsp;How many times can you halve 1000 until only 1 element is left?
 
 </details>
 
 <details><summary>💡 <b>Hint 3</b> (click to reveal)</summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Height in edges = levels - 1.
+&nbsp;&nbsp;&nbsp;&nbsp;The answer is floor(log2 n) + 1. Compute log2(1000) first.
 
 </details>
 
 <p align="center"><b>👇 Think first, then pick your answer. One click opens a pre-filled issue, just press "Submit new issue".</b></p>
 
 <p align="center">
-  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p7&body=Answer%3A%202"><img src="https://img.shields.io/badge/A-2-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option A: 2" /></a>
-  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p7&body=Answer%3A%203"><img src="https://img.shields.io/badge/B-3-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option B: 3" /></a>
-  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p7&body=Answer%3A%204"><img src="https://img.shields.io/badge/C-4-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option C: 4" /></a>
-  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p7&body=Answer%3A%207"><img src="https://img.shields.io/badge/D-7-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option D: 7" /></a>
+  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p1&body=Answer%3A%209"><img src="https://img.shields.io/badge/A-9-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option A: 9" /></a>
+  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p1&body=Answer%3A%2010"><img src="https://img.shields.io/badge/B-10-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option B: 10" /></a>
+  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p1&body=Answer%3A%2011"><img src="https://img.shields.io/badge/C-11-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option C: 11" /></a>
+  <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p1&body=Answer%3A%201000"><img src="https://img.shields.io/badge/D-1000-1f2a44?style=for-the-badge&labelColor=00b8a9" alt="Option D: 1000" /></a>
 </p>
 
-<p align="center"><sub>Prefer typing? <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p7&body=Answer%3A%20">Answer manually</a>. A bot checks your answer within a minute.</sub></p>
+<p align="center"><sub>Prefer typing? <a href="https://github.com/Prachiverma44/Prachiverma44/issues/new?title=arena%3A%20p1&body=Answer%3A%20">Answer manually</a>. A bot checks your answer within a minute.</sub></p>
 
 <p align="center">
   <a href="https://github.com/Prachiverma44"><img src="assets/arena-board.svg?v=0f986249" width="100%" alt="Hall of Fame" /></a>
 </p>
 
-<details><summary>📖 <b>Yesterday's solution:</b> Count the Prints</summary>
+<details><summary>📖 <b>Yesterday's solution:</b> Perfect Tree Height</summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Answer: 55**. 1 + 2 + ... + 10 = 10 x 11 / 2 = 55. In general it is n(n+1)/2, which is O(n^2).
+&nbsp;&nbsp;&nbsp;&nbsp;**Answer: 3**. 2^4 - 1 = 15, so there are 4 levels. Height in edges is 4 - 1 = 3.
 
 </details>
 
